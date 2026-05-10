@@ -4,7 +4,7 @@ from gtts import gTTS
 import os
 
 # API Setup
-genai.configure(api_key=st.secrest["GEMINI_API_KEY")
+genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
 model = genai.GenerativeModel('models/gemini-2.5-flash')
 
 st.title("🤖 Sumit AI")
